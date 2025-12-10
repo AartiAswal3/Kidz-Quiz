@@ -1,0 +1,114 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  margin: 0;
+  padding: 0;
+  transition: background 0.5s ease;
+}
+
+h1 {
+  color: #333;
+  text-shadow: 1px 1px 2px #aaa;
+}
+
+.screen {
+  display: none;
+  padding: 40px;
+}
+
+.active {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+button {
+  padding: 12px 25px;
+  margin-top: 15px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+  transform: scale(1.05);
+}
+
+select {
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  border: 2px solid #4caf50;
+}
+
+#question-container {
+  margin: 20px auto;
+  width: 80%;
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+#question-container:hover {
+  transform: scale(1.02);
+}
+
+.option {
+  display: block;
+  background-color: #e3f2fd;
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 12px;
+  width: 60%;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.option:hover {
+  background-color: #bbdefb;
+  transform: scale(1.03);
+}
+
+.correct {
+  background-color: #a5d6a7 !important;
+  animation: pulse 0.5s ease;
+}
+
+.wrong {
+  background-color: #ef9a9a !important;
+  animation: shake 0.3s ease;
+}
+
+#feedback {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

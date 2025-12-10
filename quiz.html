@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Quiz Game</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+  <!-- Main Menu -->
+  <div id="main-menu" class="screen active">
+    <h1>🎯 Kids Quiz Game</h1>
+    <h3>Select Subject</h3>
+    <select id="subject">
+        <option value="">Select Subject</option>
+      <option value="math">Math</option>
+      <option value="english">English</option>
+      <option value="hindi">Hindi</option>
+      <option value="logic">Logic</option>
+    </select>
+    <br><br>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <!-- Quiz Screen -->
+  <!-- Quiz Screen -->
+<div id="quiz-screen" class="screen">
+  <h2 id="subject-title"></h2>
+  <div id="question-container">
+    <p id="question"></p>
+
+    <!-- Feedback message -->
+    <p id="feedback"></p>
+
+    <div id="options"></div>
+  </div>
+  <button id="next-btn" onclick="nextQuestion()">Next</button>
+</div>
+
+  <!-- Result Screen -->
+  <div id="result-screen" class="screen">
+    <h2>🏁 Quiz Finished!</h2>
+    <p id="score"></p>
+    <button onclick="playAgain()">Play Again</button>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
